@@ -37,7 +37,7 @@ def _split_message(text: str, max_len: int = 4096) -> list[str]:
 
 async def _send(update: Update, text: str) -> None:
     for chunk in _split_message(text):
-        await update.message.reply_text(chunk, parse_mode="Markdown")
+        await update.message.reply_text(chunk)
 
 
 # ---------------------------------------------------------------------------
